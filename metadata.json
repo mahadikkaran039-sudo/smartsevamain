@@ -1,0 +1,7 @@
+{
+  "name": "Nagpur Civic Platform - SmartSetu",
+  "description": "Civic social reporting and AI-powered municipal triage platform for Nagpur citizens and NMC government officials.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
